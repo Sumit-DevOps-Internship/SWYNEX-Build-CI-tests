@@ -59,8 +59,10 @@ The expected FAIL results represent correct rejection
 of invalid inputs.
 
 ## CI workflow
+
 GitHub Actions runs linting, formatting and pytest
-on pushes and pull requests targeting main and develop.
+on pushes to main, develop and feature/task-2-ci-tests,
+and on pull requests targeting these branches.
 
 See .github/workflows/ci.yml.
 
