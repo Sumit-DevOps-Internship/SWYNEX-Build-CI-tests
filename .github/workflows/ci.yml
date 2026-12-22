@@ -2,9 +2,9 @@ name: CI - Delivery Pipeline Tests
 
 on:
   push:
-    branches: [main, develop]
+    branches: [main, develop, feature/task-2-ci-tests]
   pull_request:
-    branches: [main, develop]
+    branches: [main, develop, feature/task-2-ci-tests]
 
 permissions:
   contents: read
